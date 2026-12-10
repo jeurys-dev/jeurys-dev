@@ -1,14 +1,14 @@
-### Hola, soy Jeurys Durán 👋
+### Hi there, I'm Jeurys Durán 👋
 
-Estudiante de **Ingeniería de Software en UNAPEC** (Santo Domingo, RD) enfocado en construir soluciones web, backend y aplicaciones móviles escalables.
+**Software Engineering student at UNAPEC** (Santo Domingo, Dominican Republic) focused on building scalable web, backend, and mobile applications.
 
-#### 🛠️ Stack Tecnológico
+#### 🛠️ Tech Stack
 ![JavaScript](https://shields.io)
 ![Node.js](https://shields.io)
 ![React Native](https://shields.io)
 ![PostgreSQL](https://shields.io)
 ![Git](https://shields.io)
 
-#### 🚀 En qué estoy trabajando ahora
-- Dominando arquitectura de software, APIs RESTful y JavaScript moderno.
-- Construyendo proyectos reales y soluciones SaaS de comercio electrónico.
+#### 🚀 Currently Working On
+- Mastering software architecture, RESTful APIs, and modern JavaScript (ES6+).
+- Building real-world e-commerce SaaS solutions and mobile applications.
