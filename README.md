@@ -3,11 +3,7 @@
 **Software Engineering student at UNAPEC** (Santo Domingo, Dominican Republic) focused on building scalable web, backend, and mobile applications.
 
 #### 🛠️ Tech Stack
-![JavaScript](https://shields.io)
-![Node.js](https://shields.io)
-![React Native](https://shields.io)
-![PostgreSQL](https://shields.io)
-![Git](https://shields.io)
+[![My Skills](https://skillicons.dev)](https://skillicons.dev)
 
 #### 🚀 Currently Working On
 - Mastering software architecture, RESTful APIs, and modern JavaScript (ES6+).
