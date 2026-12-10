@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hola, soy Jeurys Durán 👋
 
-<!--
-**jeurys-dev/jeurys-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería de Software en UNAPEC** (Santo Domingo, RD) enfocado en construir soluciones web, backend y aplicaciones móviles escalables.
 
-Here are some ideas to get you started:
+#### 🛠️ Stack Tecnológico
+![JavaScript](https://shields.io)
+![Node.js](https://shields.io)
+![React Native](https://shields.io)
+![PostgreSQL](https://shields.io)
+![Git](https://shields.io)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 En qué estoy trabajando ahora
+- Dominando arquitectura de software, APIs RESTful y JavaScript moderno.
+- Construyendo proyectos reales y soluciones SaaS de comercio electrónico.
