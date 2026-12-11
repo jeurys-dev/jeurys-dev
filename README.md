@@ -3,7 +3,13 @@
 **Software Engineering student at UNAPEC** (Santo Domingo, Dominican Republic) focused on building scalable web, backend, and mobile applications.
 
 #### 🛠️ Tech Stack
-[![My Skills](https://skillicons.dev)](https://skillicons.dev)
+<p align="left">
+  <img src="https://githubusercontent.com" alt="JavaScript" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="Node.js" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="React Native" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="PostgreSQL" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="Git" width="40" height="40"/>
+</p>
 
 #### 🚀 Currently Working On
 - Mastering software architecture, RESTful APIs, and modern JavaScript (ES6+).
